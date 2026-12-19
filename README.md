@@ -1,3 +1,14 @@
-# Syamlal Sankaran Kunnath — Academic Website
+# Syamlal Sankaran Kunnath — academic website
 
-A multi-page GitHub Pages website. Upload the contents of this folder to the repository root. The profile-photo space is intentionally empty for now.
+## Files
+- `index.html` — homepage and About biography
+- `publications.html` — publications
+- `projects.html` — research projects
+- `conferences.html` — conference presentations
+- `contact.html` — contact details
+- `style.css` — shared dark academic theme
+
+## Add your profile photograph
+Place your photograph in this folder and name it exactly `photo.png`. The homepage displays it in a circular frame on the right side of the introduction. Use a square or portrait image; CSS crops it to a circle automatically.
+
+Upload all files to the root of your GitHub Pages repository.
